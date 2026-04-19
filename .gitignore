@@ -1,0 +1,11 @@
+node_modules
+.env
+tf-env/
+uploads/
+uploaded_qr_codes/
+
+# Large files
+upi_qr_stego_dataset_lsb/
+ml_inference/multiclass_steganography_detector_model.h5
+multiclass_steganography_detector_model.h5
+best_model.h5
