@@ -3,6 +3,9 @@
 
 A comprehensive web application that uses machine learning to detect potentially malicious QR codes and protect users from security threats. Shield Pay combines advanced ML analysis with an intuitive interface to provide real-time QR code security assessment.
 
+# Start -> 
+npm run dev
+
 ## Features
 
 - **AI-Powered QR Analysis**: Machine learning model to classify QR codes as safe, suspicious, or malicious
@@ -122,10 +125,6 @@ The ML inference engine is located in the `ml_inference/` directory:
 ## License
 
 MIT License - see LICENSE file for details
-
-## Author
-
-Priyanshu Singh
 
 ## Support
 
